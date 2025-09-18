@@ -86,8 +86,8 @@ describe('Image Processing Utility', () => {
 
     it('should handle different filenames and dimensions', () => {
       expect(generateCacheFilename('test', 100, 100)).toBe('test-100x100.jpg');
-      expect(generateCacheFilename('image-name', 50, 75)).toBe(
-        'image-name-50x75.jpg'
+      expect(generateCacheFilename('ameerIsTesting', 50, 75)).toBe(
+        'ameerIsTesting-50x75.jpg'
       );
     });
   });
