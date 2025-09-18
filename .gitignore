@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# this folder created for myself
+docs/
+instructions.md
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Cache files
+.eslintcache
+*.tsbuildinfo
+
+# Cached processed images
+assets/thumb/*.jpg
+assets/thumb/*.jpeg
+assets/thumb/*.png
+assets/thumb/*.gif
+assets/thumb/*.webp
+
+# Keep directory structure
+!assets/thumb/.gitkeep
+!assets/full/.gitkeep
+
+# Coverage reports
+coverage/
